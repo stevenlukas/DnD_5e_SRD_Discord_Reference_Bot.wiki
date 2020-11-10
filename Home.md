@@ -39,3 +39,6 @@
 
 !trait : Provides the base trait information and any associated description
 
+## Discord
+
+https://discord.gg/pykqbG5wZQ
